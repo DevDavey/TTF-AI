@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>TTF AI Instructor — The Unfair Advantage Hidden in Your Discord</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Syne:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Outfit:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
 <style>
 :root {
   --gold: #C9A84C;
@@ -32,7 +32,7 @@ html { scroll-behavior: smooth; }
 body {
   background: var(--black);
   color: var(--text);
-  font-family: 'Syne', sans-serif;
+  font-family: 'Outfit', sans-serif;
   overflow-x: hidden;
 }
 
@@ -385,11 +385,14 @@ nav {
 
 .pain-grid {
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(290px, 1fr));
+  grid-template-columns: repeat(2, 1fr);
   gap: 1px;
   background: var(--border);
   border: 1px solid var(--border);
   margin-top: 60px;
+}
+@media (max-width: 640px) {
+  .pain-grid { grid-template-columns: 1fr; }
 }
 .pain-card {
   background: var(--surface);
@@ -940,7 +943,7 @@ nav {
   margin-bottom: 6px;
 }
 .price sup {
-  font-family: 'Syne', sans-serif;
+  font-family: 'Outfit', sans-serif;
   font-size: 1.5rem;
   font-weight: 700;
   color: var(--gold);
@@ -1129,7 +1132,7 @@ footer p { font-size: 0.78rem; color: var(--muted2); }
   <div class="hero-proof">
     <div class="proof-item"><span class="proof-check">✓</span> Course-grounded answers only</div>
     <div class="proof-divider"></div>
-    <div class="proof-item"><span class="proof-check">✓</span> 30-day money back</div>
+    <div class="proof-item"><span class="proof-check">✓</span> Cancel anytime</div>
     <div class="proof-divider"></div>
     <div class="proof-item"><span class="proof-check">✓</span> No setup required</div>
   </div>
@@ -1496,7 +1499,7 @@ footer p { font-size: 0.78rem; color: var(--muted2); }
       </div>
       <div class="faq-item">
         <div class="faq-q">What if it's not for me? <span class="arrow">+</span></div>
-        <div class="faq-a">Then you get your money back. Full 30-day money-back guarantee, no questions asked, no explanations needed. You can cancel anytime from your account page in under 30 seconds.</div>
+        <div class="faq-a">Simple. You can cancel anytime from your account page in under 30 seconds — no questions asked, no explanation needed, no runaround.</div>
       </div>
     </div>
   </div>
@@ -1531,7 +1534,7 @@ footer p { font-size: 0.78rem; color: var(--muted2); }
           Unlock AI Instructor Now — $47/mo →
         </a>
         <div class="guarantee">
-          🔒 &nbsp;30-day money-back guarantee. No questions asked. Cancel anytime.
+          🔒 &nbsp;Cancel anytime. No questions asked. No hassle.
         </div>
       </div>
 
