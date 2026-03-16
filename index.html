@@ -1,11 +1,9 @@
 <!doctype html>
-<html lang="en">
+<html lang="fr">
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>
-      TTF AI Instructor — The Unfair Advantage Hidden in Your Discord
-    </title>
+    <title>TTF AI Instructor — L'Avantage Caché dans Ton Discord</title>
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link
       href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Outfit:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap"
@@ -15,11 +13,9 @@
       :root {
         --gold: #c9a84c;
         --gold-bright: #f0c84a;
-        --gold-glow: rgba(201, 168, 76, 0.25);
         --black: #06080a;
         --surface: #0c0f12;
         --card: #111418;
-        --card-hover: #161b20;
         --border: rgba(201, 168, 76, 0.15);
         --border-bright: rgba(201, 168, 76, 0.4);
         --text: #e2d9c5;
@@ -28,9 +24,7 @@
         --green: #3ddb7c;
         --red: #f0524a;
         --white: #f4efe6;
-        --discord: #5865f2;
       }
-
       *,
       *::before,
       *::after {
@@ -41,15 +35,12 @@
       html {
         scroll-behavior: smooth;
       }
-
       body {
         background: var(--black);
         color: var(--text);
         font-family: "Outfit", sans-serif;
         overflow-x: hidden;
       }
-
-      /* ─── GRAIN ─── */
       body::after {
         content: "";
         position: fixed;
@@ -59,7 +50,6 @@
         z-index: 9999;
       }
 
-      /* ─── NAV ─── */
       nav {
         position: fixed;
         top: 0;
@@ -73,7 +63,6 @@
         background: rgba(6, 8, 10, 0.9);
         backdrop-filter: blur(24px);
         border-bottom: 1px solid var(--border);
-        transition: padding 0.3s;
       }
       .logo {
         font-family: "Bebas Neue", sans-serif;
@@ -87,7 +76,7 @@
       .nav-right {
         display: flex;
         align-items: center;
-        gap: 32px;
+        gap: 28px;
       }
       .nav-link {
         font-size: 0.78rem;
@@ -127,7 +116,44 @@
         transform: translateY(-1px);
       }
 
-      /* ─── URGENT BANNER ─── */
+      /* LANG TOGGLE */
+      .lang-toggle {
+        display: flex;
+        align-items: center;
+        border: 1px solid var(--border);
+        overflow: hidden;
+        border-radius: 3px;
+        flex-shrink: 0;
+      }
+      .lang-btn {
+        background: transparent;
+        color: var(--muted);
+        font-family: "JetBrains Mono", monospace;
+        font-size: 0.68rem;
+        font-weight: 600;
+        letter-spacing: 1.5px;
+        text-transform: uppercase;
+        padding: 7px 13px;
+        border: none;
+        cursor: pointer;
+        transition: all 0.2s;
+        line-height: 1;
+      }
+      .lang-btn.active {
+        background: var(--gold);
+        color: var(--black);
+      }
+      .lang-btn:not(.active):hover {
+        color: var(--gold);
+        background: rgba(201, 168, 76, 0.07);
+      }
+      .lang-sep {
+        width: 1px;
+        height: 28px;
+        background: var(--border);
+        flex-shrink: 0;
+      }
+
       .urgent-banner {
         background: linear-gradient(
           90deg,
@@ -137,8 +163,7 @@
           transparent 100%
         );
         border-bottom: 1px solid var(--border);
-        padding: 12px 24px;
-        padding-top: 18px;
+        padding: 12px 24px 12px;
         text-align: center;
         font-size: 0.75rem;
         font-weight: 600;
@@ -146,7 +171,6 @@
         text-transform: uppercase;
         color: var(--gold);
         margin-top: 61px;
-        position: relative;
       }
       .urgent-banner strong {
         color: var(--white);
@@ -173,7 +197,6 @@
         }
       }
 
-      /* ─── HERO ─── */
       .hero {
         min-height: 100vh;
         display: flex;
@@ -255,7 +278,6 @@
         z-index: 1;
         animation: fadeUp 0.7s ease both;
       }
-
       .hero h1 {
         font-family: "Bebas Neue", sans-serif;
         font-size: clamp(3.8rem, 11vw, 10rem);
@@ -267,14 +289,10 @@
         animation: fadeUp 0.9s 0.1s ease both;
         max-width: 1000px;
       }
-      .hero h1 .gold {
+      .hero h1 em {
+        font-style: normal;
         color: var(--gold);
       }
-      .hero h1 .outline {
-        -webkit-text-stroke: 2px var(--gold);
-        color: transparent;
-      }
-
       .hero-divider {
         width: 1px;
         height: 48px;
@@ -289,7 +307,6 @@
         z-index: 1;
         animation: fadeUp 0.9s 0.2s ease both;
       }
-
       .hero-sub {
         font-size: clamp(1rem, 2vw, 1.25rem);
         color: var(--muted);
@@ -304,7 +321,6 @@
         color: var(--text);
         font-weight: 600;
       }
-
       .hero-cta-group {
         display: flex;
         gap: 14px;
@@ -315,7 +331,6 @@
         flex-wrap: wrap;
         justify-content: center;
       }
-
       .btn-primary {
         background: var(--gold);
         color: var(--black);
@@ -361,7 +376,6 @@
         transform: translateY(-2px);
         box-shadow: 0 16px 48px rgba(201, 168, 76, 0.35);
       }
-
       .btn-ghost {
         background: transparent;
         color: var(--text);
@@ -380,7 +394,6 @@
         border-color: var(--gold);
         color: var(--gold);
       }
-
       .hero-proof {
         display: flex;
         align-items: center;
@@ -409,7 +422,6 @@
         height: 14px;
         background: var(--border);
       }
-
       @keyframes fadeUp {
         from {
           opacity: 0;
@@ -421,7 +433,6 @@
         }
       }
 
-      /* ─── TICKER ─── */
       .ticker-wrap {
         overflow: hidden;
         background: rgba(201, 168, 76, 0.04);
@@ -460,7 +471,6 @@
         }
       }
 
-      /* ─── SECTIONS ─── */
       .section {
         padding: 110px 24px;
         position: relative;
@@ -488,7 +498,6 @@
         max-width: 80px;
       }
 
-      /* ─── PAIN SECTION ─── */
       .pain-section {
         background: var(--surface);
       }
@@ -503,7 +512,6 @@
         font-style: normal;
         color: var(--gold);
       }
-
       .pain-intro {
         font-size: 1.05rem;
         color: var(--muted);
@@ -512,7 +520,6 @@
         margin-top: 20px;
         font-weight: 400;
       }
-
       .pain-grid {
         display: grid;
         grid-template-columns: repeat(2, 1fr);
@@ -568,7 +575,6 @@
         line-height: 1.65;
       }
 
-      /* ─── STATEMENT BRIDGE ─── */
       .statement-section {
         padding: 130px 24px;
         text-align: center;
@@ -595,7 +601,8 @@
         position: relative;
         z-index: 1;
       }
-      .statement-section h2 .gold {
+      .statement-section h2 em {
+        font-style: normal;
         color: var(--gold);
       }
       .statement-section h2 .outline {
@@ -612,7 +619,6 @@
         z-index: 1;
       }
 
-      /* ─── DEMO CHAT ─── */
       .demo-section {
         background: var(--surface);
       }
@@ -655,7 +661,6 @@
         line-height: 1.65;
       }
 
-      /* Discord Chat Mock */
       .chat-mock {
         background: #1e2124;
         border-radius: 10px;
@@ -663,7 +668,6 @@
         box-shadow:
           0 40px 100px rgba(0, 0, 0, 0.7),
           0 0 0 1px rgba(255, 255, 255, 0.04);
-        position: relative;
       }
       .chat-header {
         background: #17191c;
@@ -703,7 +707,6 @@
         flex-direction: column;
         gap: 18px;
       }
-
       .msg {
         display: flex;
         gap: 14px;
@@ -724,7 +727,6 @@
       .avatar-student {
         background: #5865f2;
         color: white;
-        font-family: "Syne", sans-serif;
       }
       .avatar-ai {
         background: transparent;
@@ -786,7 +788,6 @@
         color: #dcddde;
         line-height: 1.55;
       }
-
       .video-clip {
         background: rgba(0, 0, 0, 0.5);
         border: 1px solid rgba(201, 168, 76, 0.25);
@@ -838,7 +839,6 @@
         font-family: "JetBrains Mono", monospace;
         white-space: nowrap;
       }
-
       .typing-row {
         display: flex;
         gap: 14px;
@@ -879,7 +879,6 @@
         margin-left: 4px;
       }
 
-      /* ─── FEATURES ─── */
       .features-section {
         background: var(--black);
       }
@@ -964,7 +963,6 @@
         padding: 3px 8px;
       }
 
-      /* ─── STATS ─── */
       .stats-section {
         background: var(--gold);
         padding: 80px 24px;
@@ -1009,7 +1007,6 @@
         margin-top: 6px;
       }
 
-      /* ─── COMPARISON ─── */
       .comparison-section {
         background: var(--surface);
       }
@@ -1075,7 +1072,6 @@
         font-size: 1.1rem;
       }
 
-      /* ─── TESTIMONIALS ─── */
       .testimonials-section {
         background: var(--black);
       }
@@ -1161,7 +1157,6 @@
         margin-top: 2px;
       }
 
-      /* ─── FAQ ─── */
       .faq-section {
         background: var(--surface);
       }
@@ -1224,7 +1219,6 @@
         padding: 0 28px 24px;
       }
 
-      /* ─── PRICING ─── */
       .pricing-section {
         background: var(--black);
       }
@@ -1333,7 +1327,6 @@
       .price-yearly strong {
         color: var(--green);
       }
-
       .price-features {
         list-style: none;
         margin-bottom: 32px;
@@ -1354,7 +1347,6 @@
         flex-shrink: 0;
         margin-top: 1px;
       }
-
       .guarantee {
         margin-top: 20px;
         padding: 14px 18px;
@@ -1366,7 +1358,6 @@
         text-align: center;
         font-weight: 600;
       }
-
       .pricing-value-list {
         display: flex;
         flex-direction: column;
@@ -1401,7 +1392,6 @@
         line-height: 1.6;
       }
 
-      /* ─── FINAL CTA ─── */
       .final-cta {
         padding: 140px 24px;
         text-align: center;
@@ -1455,7 +1445,6 @@
         z-index: 1;
       }
 
-      /* ─── FOOTER ─── */
       footer {
         background: var(--black);
         border-top: 1px solid var(--border);
@@ -1471,7 +1460,6 @@
         color: var(--muted2);
       }
 
-      /* ─── REVEAL ─── */
       .reveal {
         opacity: 0;
         transform: translateY(28px);
@@ -1493,7 +1481,6 @@
         transition-delay: 0.3s;
       }
 
-      /* ─── MOBILE ─── */
       @media (max-width: 768px) {
         nav {
           padding: 14px 20px;
@@ -1516,71 +1503,119 @@
     </style>
   </head>
   <body>
-    <!-- NAV -->
     <nav>
       <div class="logo">TTF <span>AI</span></div>
       <div class="nav-right">
-        <a href="#features" class="nav-link">Features</a>
-        <a href="#pricing" class="nav-link">Pricing</a>
-        <a href="#pricing" class="nav-cta">Get Access</a>
+        <a
+          href="#features"
+          class="nav-link t"
+          data-fr="Fonctionnalités"
+          data-en="Features"
+          >Fonctionnalités</a
+        >
+        <a href="#pricing" class="nav-link t" data-fr="Tarifs" data-en="Pricing"
+          >Tarifs</a
+        >
+        <div class="lang-toggle">
+          <button class="lang-btn active" id="btn-fr" onclick="setLang('fr')">
+            FR
+          </button>
+          <div class="lang-sep"></div>
+          <button class="lang-btn" id="btn-en" onclick="setLang('en')">
+            EN
+          </button>
+        </div>
+        <a
+          href="#pricing"
+          class="nav-cta t"
+          data-fr="Accéder"
+          data-en="Get Access"
+          >Accéder</a
+        >
       </div>
     </nav>
 
-    <!-- URGENT BANNER -->
     <div class="urgent-banner">
       <span class="urgent-dot"></span>
-      <strong>247 students</strong> are actively using TTF AI right now
-      &nbsp;·&nbsp; Available exclusively to TTF course members
+      <strong id="student-count">247 étudiants</strong>
+      <span
+        class="t"
+        data-fr="utilisent TTF AI en ce moment &nbsp;·&nbsp; Exclusif aux membres du cours TTF"
+        data-en="are actively using TTF AI right now &nbsp;·&nbsp; Available exclusively to TTF course members"
+        >utilisent TTF AI en ce moment &nbsp;·&nbsp; Exclusif aux membres du
+        cours TTF</span
+      >
     </div>
 
-    <!-- HERO -->
     <section class="hero">
       <div class="hero-grid"></div>
       <div class="hero-glow"></div>
       <div class="hero-glow-2"></div>
-
       <div class="eyebrow">
         <span class="urgent-dot"></span>
-        Now live inside your Discord
-      </div>
-
-      <h1>
-        YOUR COURSE<br />
-        HAS A SECRET<br />
-        <em>WEAPON.</em>
-      </h1>
-
-      <div class="hero-divider"></div>
-
-      <p class="hero-sub">
-        A <strong>24/7 AI instructor</strong> trained on every TTF lesson, every
-        module, every concept — that lives inside your Discord and answers your
-        questions <strong>before the market opens.</strong>
-      </p>
-
-      <div class="hero-cta-group">
-        <a href="#pricing" class="btn-primary"
-          >Unlock AI Instructor — $47/mo →</a
+        <span
+          class="t"
+          data-fr="Maintenant actif dans ton Discord"
+          data-en="Now live inside your Discord"
+          >Maintenant actif dans ton Discord</span
         >
-        <a href="#demo" class="btn-ghost">See it in action</a>
       </div>
-
+      <h1 id="hero-h1">TON COURS A UNE<br />ARME <em>SECRÈTE.</em></h1>
+      <div class="hero-divider"></div>
+      <p class="hero-sub" id="hero-sub">
+        Un <strong>instructeur IA 24/7</strong> entraîné sur chaque leçon TTF,
+        chaque module, chaque concept — qui vit dans ton Discord et répond à tes
+        questions <strong>avant l'ouverture des marchés.</strong>
+      </p>
+      <div class="hero-cta-group">
+        <a
+          href="#pricing"
+          class="btn-primary t"
+          data-fr="Déverrouiller l'Instructeur IA — 47$/mois →"
+          data-en="Unlock AI Instructor — $47/mo →"
+          >Déverrouiller l'Instructeur IA — 47$/mois →</a
+        >
+        <a
+          href="#demo"
+          class="btn-ghost t"
+          data-fr="Voir en action"
+          data-en="See it in action"
+          >Voir en action</a
+        >
+      </div>
       <div class="hero-proof">
         <div class="proof-item">
-          <span class="proof-check">✓</span> Course-grounded answers only
+          <span class="proof-check">✓</span>
+          <span
+            class="t"
+            data-fr="Réponses ancrées dans le cours"
+            data-en="Course-grounded answers only"
+            >Réponses ancrées dans le cours</span
+          >
         </div>
         <div class="proof-divider"></div>
         <div class="proof-item">
-          <span class="proof-check">✓</span> Cancel anytime
+          <span class="proof-check">✓</span>
+          <span
+            class="t"
+            data-fr="Annulation à tout moment"
+            data-en="Cancel anytime"
+            >Annulation à tout moment</span
+          >
         </div>
         <div class="proof-divider"></div>
         <div class="proof-item">
-          <span class="proof-check">✓</span> No setup required
+          <span class="proof-check">✓</span>
+          <span
+            class="t"
+            data-fr="Aucune configuration requise"
+            data-en="No setup required"
+            >Aucune configuration requise</span
+          >
         </div>
       </div>
     </section>
 
-    <!-- TICKER -->
     <div class="ticker-wrap">
       <div class="ticker">
         <span class="ticker-item">BTC/USD <span class="up">▲ 2.1%</span></span>
@@ -1595,7 +1630,12 @@
         <span class="ticker-item"
           >XAU/USD <span class="down">▼ 0.5%</span></span
         >
-        <span class="ticker-item">TTF AI — Always On · Always Accurate</span>
+        <span
+          class="ticker-item t"
+          data-fr="TTF AI — Toujours Actif · Toujours Précis"
+          data-en="TTF AI — Always On · Always Accurate"
+          >TTF AI — Toujours Actif · Toujours Précis</span
+        >
         <span class="ticker-item">BTC/USD <span class="up">▲ 2.1%</span></span>
         <span class="ticker-item"
           >ETH/USD <span class="down">▼ 0.8%</span></span
@@ -1608,111 +1648,200 @@
         <span class="ticker-item"
           >XAU/USD <span class="down">▼ 0.5%</span></span
         >
-        <span class="ticker-item">TTF AI — Always On · Always Accurate</span>
+        <span
+          class="ticker-item t"
+          data-fr="TTF AI — Toujours Actif · Toujours Précis"
+          data-en="TTF AI — Always On · Always Accurate"
+          >TTF AI — Toujours Actif · Toujours Précis</span
+        >
       </div>
     </div>
 
-    <!-- PAIN SECTION -->
     <section class="section pain-section">
       <div class="section-inner">
-        <div class="section-label">The Problem</div>
+        <div
+          class="section-label t"
+          data-fr="Le Problème"
+          data-en="The Problem"
+        >
+          Le Problème
+        </div>
         <h2>
-          You paid for the knowledge.<br /><em
-            >You deserve to actually keep it.</em
+          <span
+            class="t"
+            data-fr="Tu as payé pour le savoir."
+            data-en="You paid for the knowledge."
+            >Tu as payé pour le savoir.</span
+          ><br /><em
+            class="t"
+            data-fr="Tu mérites vraiment d'en profiter."
+            data-en="You deserve to actually keep it."
+            >Tu mérites vraiment d'en profiter.</em
           >
         </h2>
-        <p class="pain-intro">
-          Most students finish a module, then lose 60% of what they just learned
-          within 48 hours. Not because they're bad students — because they have
-          no one to ask questions to when it counts.
+        <p
+          class="pain-intro t"
+          data-fr="La plupart des étudiants terminent un module, puis oublient 60% de ce qu'ils viennent d'apprendre dans les 48 heures. Pas parce qu'ils sont de mauvais étudiants — mais parce qu'ils n'ont personne à qui poser leurs questions quand ça compte."
+          data-en="Most students finish a module, then lose 60% of what they just learned within 48 hours. Not because they're bad students — because they have no one to ask questions to when it counts."
+        >
+          La plupart des étudiants terminent un module, puis oublient 60% de ce
+          qu'ils viennent d'apprendre dans les 48 heures. Pas parce qu'ils sont
+          de mauvais étudiants — mais parce qu'ils n'ont personne à qui poser
+          leurs questions quand ça compte.
         </p>
         <div class="pain-grid">
           <div class="pain-card reveal">
             <span class="pain-icon">🕐</span>
-            <h3>You have a question at 11pm.</h3>
-            <p>
-              The market doesn't care what time it is. A setup is forming, you
-              half-remember the lesson, and you're not sure if you're seeing it
-              right. There's nobody to ask.
+            <h3
+              class="t"
+              data-fr="Tu as une question à 23h."
+              data-en="You have a question at 11pm."
+            >
+              Tu as une question à 23h.
+            </h3>
+            <p
+              class="t"
+              data-fr="Le marché n'a pas d'horaire. Une configuration se forme, tu te souviens vaguement de la leçon, et tu n'es pas sûr de ce que tu vois. Il n'y a personne à qui demander."
+              data-en="The market doesn't care what time it is. A setup is forming, you half-remember the lesson, and you're not sure if you're seeing it right. There's nobody to ask."
+            >
+              Le marché n'a pas d'horaire. Une configuration se forme, tu te
+              souviens vaguement de la leçon, et tu n'es pas sûr de ce que tu
+              vois. Il n'y a personne à qui demander.
             </p>
           </div>
           <div class="pain-card reveal reveal-delay-1">
             <span class="pain-icon">📼</span>
-            <h3>Rewatching a 40-minute module for one answer.</h3>
-            <p>
-              You know it was covered. You remember roughly when. But finding
-              the exact moment — that's 20 minutes of your day gone, every
-              single time.
+            <h3
+              class="t"
+              data-fr="Réécouter un module de 40 minutes pour une seule réponse."
+              data-en="Rewatching a 40-minute module for one answer."
+            >
+              Réécouter un module de 40 minutes pour une seule réponse.
+            </h3>
+            <p
+              class="t"
+              data-fr="Tu sais que c'était couvert. Tu te rappelles à peu près quand. Mais trouver le moment exact — c'est 20 minutes de ta journée de perdues, à chaque fois."
+              data-en="You know it was covered. You remember roughly when. But finding the exact moment — that's 20 minutes of your day gone, every single time."
+            >
+              Tu sais que c'était couvert. Tu te rappelles à peu près quand.
+              Mais trouver le moment exact — c'est 20 minutes de ta journée de
+              perdues, à chaque fois.
             </p>
           </div>
           <div class="pain-card reveal reveal-delay-2">
             <span class="pain-icon">🤐</span>
-            <h3>The question you're afraid to ask.</h3>
-            <p>
-              In a group chat, everyone looks confident. You've been sitting on
-              a "dumb" question for a week. You already know 80% of the answer
-              but that missing 20% is costing you real money.
+            <h3
+              class="t"
+              data-fr="La question que tu as peur de poser."
+              data-en="The question you're afraid to ask."
+            >
+              La question que tu as peur de poser.
+            </h3>
+            <p
+              class="t"
+              data-fr="Dans le groupe, tout le monde a l'air confiant. Tu gardes une question «stupide» depuis une semaine. Tu connais 80% de la réponse, mais ce 20% manquant te coûte de l'argent réel."
+              data-en='In a group chat, everyone looks confident. You&apos;ve been sitting on a "dumb" question for a week. You already know 80% of the answer but that missing 20% is costing you real money.'
+            >
+              Dans le groupe, tout le monde a l'air confiant. Tu gardes une
+              question «stupide» depuis une semaine. Tu connais 80% de la
+              réponse, mais ce 20% manquant te coûte de l'argent réel.
             </p>
           </div>
           <div class="pain-card reveal reveal-delay-3">
             <span class="pain-icon">🌐</span>
-            <h3>Google gives you generic answers.</h3>
-            <p>
-              You search the concept. You get Reddit threads, YouTube videos,
-              and opinions from strangers who've never seen the TTF framework.
-              None of it fits. None of it matches.
+            <h3
+              class="t"
+              data-fr="Google te donne des réponses génériques."
+              data-en="Google gives you generic answers."
+            >
+              Google te donne des réponses génériques.
+            </h3>
+            <p
+              class="t"
+              data-fr="Tu cherches le concept. Tu obtiens des fils Reddit, des vidéos YouTube, et des opinions de gens qui n'ont jamais vu le cadre TTF. Rien ne correspond. Rien ne cadre."
+              data-en="You search the concept. You get Reddit threads, YouTube videos, and opinions from strangers who've never seen the TTF framework. None of it fits. None of it matches."
+            >
+              Tu cherches le concept. Tu obtiens des fils Reddit, des vidéos
+              YouTube, et des opinions de gens qui n'ont jamais vu le cadre TTF.
+              Rien ne correspond. Rien ne cadre.
             </p>
           </div>
         </div>
       </div>
     </section>
 
-    <!-- STATEMENT -->
     <section class="statement-section">
-      <h2 class="reveal">
-        WHAT IF YOUR COURSE<br />
-        COULD ANSWER BACK.<br />
-        <em>INSTANTLY.</em><br />
-        <span class="outline">PERFECTLY.</span>
+      <h2 class="reveal" id="statement-h2">
+        ET SI TON COURS<br />POUVAIT TE RÉPONDRE.<br /><em>INSTANTANÉMENT.</em
+        ><br /><span class="outline">PARFAITEMENT.</span>
       </h2>
-      <p class="reveal reveal-delay-1">
-        The TTF AI Instructor knows every module, every concept, every lesson —
-        and it's waiting in your Discord right now.
+      <p
+        class="reveal reveal-delay-1 t"
+        data-fr="L'Instructeur IA TTF connaît chaque module, chaque concept, chaque leçon — et il t'attend dans ton Discord en ce moment."
+        data-en="The TTF AI Instructor knows every module, every concept, every lesson — and it's waiting in your Discord right now."
+      >
+        L'Instructeur IA TTF connaît chaque module, chaque concept, chaque leçon
+        — et il t'attend dans ton Discord en ce moment.
       </p>
     </section>
 
-    <!-- DEMO -->
     <section class="section demo-section" id="demo">
       <div class="section-inner">
-        <div class="section-label">See It Live</div>
+        <div
+          class="section-label t"
+          data-fr="Voir en Direct"
+          data-en="See It Live"
+        >
+          Voir en Direct
+        </div>
         <div class="demo-layout">
           <div class="demo-text">
-            <h2>
-              Ask anything.<br />Get the <em>exact lesson</em><br />that covers
-              it.
+            <h2 id="demo-h2">
+              Pose n'importe quelle question.<br />Reçois la
+              <em>leçon exacte</em><br />qui la couvre.
             </h2>
-            <p>
-              Not a Google result. Not a generic explanation. The AI pulls
-              directly from TTF course content, surfaces the exact video clip,
-              and links you straight to the module page.
+            <p
+              class="t"
+              data-fr="Pas un résultat Google. Pas une explication générique. L'IA puise directement dans le contenu du cours TTF, trouve le bon extrait vidéo, et t'envoie directement au bon module."
+              data-en="Not a Google result. Not a generic explanation. The AI pulls directly from TTF course content, surfaces the exact video clip, and links you straight to the module page."
+            >
+              Pas un résultat Google. Pas une explication générique. L'IA puise
+              directement dans le contenu du cours TTF, trouve le bon extrait
+              vidéo, et t'envoie directement au bon module.
             </p>
-            <p>
-              It remembers your conversation. You can follow up. Push back. Go
-              deeper. This is a real back-and-forth — not a search bar.
+            <p
+              class="t"
+              data-fr="Elle se souvient de ta conversation. Tu peux faire des suivis. Pousser plus loin. Approfondir. C'est une vraie conversation — pas une barre de recherche."
+              data-en="It remembers your conversation. You can follow up. Push back. Go deeper. This is a real back-and-forth — not a search bar."
+            >
+              Elle se souvient de ta conversation. Tu peux faire des suivis.
+              Pousser plus loin. Approfondir. C'est une vraie conversation — pas
+              une barre de recherche.
             </p>
-            <div class="highlight">
-              💬 "I was stuck on SMC order blocks for two weeks. Asked at 1am,
-              got the clip from Module 3, it clicked. Made my first profitable
-              trade three days later." — Marc K., Montreal
+            <div class="highlight" id="demo-highlight">
+              💬 "J'étais bloqué sur les order blocks SMC depuis deux semaines.
+              J'ai posé la question à 1h du matin, j'ai eu l'extrait du Module
+              3, et tout a cliqué. J'ai fait mon premier trade rentable trois
+              jours plus tard." — Marc K., Montréal
             </div>
-            <a href="#pricing" class="btn-primary">Unlock This Now →</a>
+            <a
+              href="#pricing"
+              class="btn-primary t"
+              data-fr="Débloquer Maintenant →"
+              data-en="Unlock This Now →"
+              >Débloquer Maintenant →</a
+            >
           </div>
-
           <div class="chat-mock">
             <div class="chat-header">
               <span class="hash">#</span>
               <span class="chat-channel-name">ai-instructor</span>
-              <span class="chat-channel-desc">• TTF Members Only</span>
+              <span
+                class="chat-channel-desc t"
+                data-fr="• Membres TTF seulement"
+                data-en="• TTF Members Only"
+                >• Membres TTF seulement</span
+              >
               <div class="online-dot"></div>
             </div>
             <div class="chat-body">
@@ -1721,15 +1850,24 @@
                 <div class="msg-content">
                   <div class="msg-name">
                     <span class="name-student">james_d</span>
-                    <span class="timestamp">Today at 11:47 PM</span>
+                    <span
+                      class="timestamp t"
+                      data-fr="Aujourd'hui à 23h47"
+                      data-en="Today at 11:47 PM"
+                      >Aujourd'hui à 23h47</span
+                    >
                   </div>
-                  <div class="msg-text">
-                    I keep confusing liquidity grabs with stop hunts — are they
-                    the same thing? How does the course define it?
+                  <div
+                    class="msg-text t"
+                    data-fr="Je confonds toujours les liquidity grabs avec les stop hunts — c'est la même chose? Comment est-ce que le cours les définit?"
+                    data-en="I keep confusing liquidity grabs with stop hunts — are they the same thing? How does the course define it?"
+                  >
+                    Je confonds toujours les liquidity grabs avec les stop hunts
+                    — c'est la même chose? Comment est-ce que le cours les
+                    définit?
                   </div>
                 </div>
               </div>
-
               <div class="msg">
                 <div class="msg-avatar avatar-ai">
                   <img
@@ -1746,17 +1884,23 @@
                   <div class="msg-name">
                     <span class="name-ai">TTF AI</span>
                     <span class="msg-badge">AI</span>
-                    <span class="timestamp">Today at 11:47 PM</span>
+                    <span
+                      class="timestamp t"
+                      data-fr="Aujourd'hui à 23h47"
+                      data-en="Today at 11:47 PM"
+                      >Aujourd'hui à 23h47</span
+                    >
                   </div>
-                  <div class="msg-text">
-                    The course draws a specific distinction here. A
+                  <div class="msg-text" id="ai-reply">
+                    Le cours fait une distinction précise ici. Un
                     <strong style="color: var(--gold)">liquidity grab</strong>
-                    refers to price sweeping a key level where orders are
-                    clustered (above swing highs or below swing lows) before
-                    reversing. A stop hunt is a subset of this — it specifically
-                    targets retail stop-loss clusters.<br /><br />
-                    The TTF framework treats them as related but not identical.
-                    Jay covers the exact criteria in Module 4 — here's the clip:
+                    désigne le prix qui balaie un niveau clé où des ordres sont
+                    regroupés (au-dessus des swing highs ou en dessous des swing
+                    lows) avant de s'inverser. Un stop hunt en est un
+                    sous-ensemble — il cible spécifiquement les clusters de
+                    stop-loss des traders retail.<br /><br />Le cadre TTF les
+                    traite comme liés mais pas identiques. Jay couvre les
+                    critères exacts dans le Module 4 — voici l'extrait :
                   </div>
                   <div class="video-clip">
                     <div class="play-btn">
@@ -1770,25 +1914,38 @@
                       </div>
                       <div class="clip-time">Module 4 · Lesson 2 · 07:23</div>
                     </div>
-                    <a href="#" class="watch-link">Watch →</a>
+                    <a
+                      href="#"
+                      class="watch-link t"
+                      data-fr="Regarder →"
+                      data-en="Watch →"
+                      >Regarder →</a
+                    >
                   </div>
                 </div>
               </div>
-
               <div class="msg">
                 <div class="msg-avatar avatar-student">JD</div>
                 <div class="msg-content">
                   <div class="msg-name">
                     <span class="name-student">james_d</span>
-                    <span class="timestamp">Today at 11:48 PM</span>
+                    <span
+                      class="timestamp t"
+                      data-fr="Aujourd'hui à 23h48"
+                      data-en="Today at 11:48 PM"
+                      >Aujourd'hui à 23h48</span
+                    >
                   </div>
-                  <div class="msg-text">
-                    ok and on BTC right now — is that sweep at 94,200 a
-                    liquidity grab or just noise?
+                  <div
+                    class="msg-text t"
+                    data-fr="ok et sur BTC là — ce sweep à 94 200 c'est un liquidity grab ou juste du bruit?"
+                    data-en="ok and on BTC right now — is that sweep at 94,200 a liquidity grab or just noise?"
+                  >
+                    ok et sur BTC là — ce sweep à 94 200 c'est un liquidity grab
+                    ou juste du bruit?
                   </div>
                 </div>
               </div>
-
               <div class="typing-row">
                 <div
                   class="msg-avatar avatar-ai"
@@ -1808,7 +1965,12 @@
                   <div class="typing-dot"></div>
                   <div class="typing-dot"></div>
                   <div class="typing-dot"></div>
-                  <span class="typing-text">TTF AI is typing...</span>
+                  <span
+                    class="typing-text t"
+                    data-fr="TTF AI est en train d'écrire..."
+                    data-en="TTF AI is typing..."
+                    >TTF AI est en train d'écrire...</span
+                  >
                 </div>
               </div>
             </div>
@@ -1817,11 +1979,17 @@
       </div>
     </section>
 
-    <!-- FEATURES -->
     <section class="section features-section" id="features">
       <div class="section-inner">
-        <div class="section-label">What You Get</div>
+        <div
+          class="section-label t"
+          data-fr="Ce Que Tu Obtiens"
+          data-en="What You Get"
+        >
+          Ce Que Tu Obtiens
+        </div>
         <h2
+          id="features-h2"
           style="
             font-family: &quot;Bebas Neue&quot;, sans-serif;
             font-size: clamp(2.4rem, 5vw, 4.5rem);
@@ -1830,120 +1998,260 @@
             max-width: 600px;
           "
         >
-          Six reasons this<br />changes everything.
+          Six raisons pour lesquelles ça change tout.
         </h2>
         <div class="features-grid">
           <div class="feature-card reveal">
             <div class="feature-num">01</div>
             <div class="feature-icon">🎯</div>
-            <h3>Answers grounded 100% in TTF content.</h3>
-            <p>
-              No generic explanations. No contradicting advice. Every answer is
-              sourced directly from your course material — so it never pulls you
-              off the TTF framework.
+            <h3
+              class="t"
+              data-fr="Réponses ancrées à 100% dans le contenu TTF."
+              data-en="Answers grounded 100% in TTF content."
+            >
+              Réponses ancrées à 100% dans le contenu TTF.
+            </h3>
+            <p
+              class="t"
+              data-fr="Aucune explication générique. Aucun conseil contradictoire. Chaque réponse provient directement du matériel du cours — pour ne jamais te sortir du cadre TTF."
+              data-en="No generic explanations. No contradicting advice. Every answer is sourced directly from your course material — so it never pulls you off the TTF framework."
+            >
+              Aucune explication générique. Aucun conseil contradictoire. Chaque
+              réponse provient directement du matériel du cours — pour ne jamais
+              te sortir du cadre TTF.
             </p>
-            <span class="feature-tag">Course-grounded</span>
+            <span
+              class="feature-tag t"
+              data-fr="Ancré dans le cours"
+              data-en="Course-grounded"
+              >Ancré dans le cours</span
+            >
           </div>
-
           <div class="feature-card reveal reveal-delay-1">
             <div class="feature-num">02</div>
             <div class="feature-icon">🎬</div>
-            <h3>The exact video clip. Instantly.</h3>
-            <p>
-              Ask a concept question, get the exact timestamp from the exact
-              lesson that covers it — plus a direct link to your Skool module
-              page. Zero hunting.
+            <h3
+              class="t"
+              data-fr="L'extrait vidéo exact. Instantanément."
+              data-en="The exact video clip. Instantly."
+            >
+              L'extrait vidéo exact. Instantanément.
+            </h3>
+            <p
+              class="t"
+              data-fr="Pose une question sur un concept, reçois le timestamp exact de la leçon exacte — plus un lien direct vers la page du module sur Skool. Zéro recherche."
+              data-en="Ask a concept question, get the exact timestamp from the exact lesson that covers it — plus a direct link to your Skool module page. Zero hunting."
+            >
+              Pose une question sur un concept, reçois le timestamp exact de la
+              leçon exacte — plus un lien direct vers la page du module sur
+              Skool. Zéro recherche.
             </p>
-            <span class="feature-tag">Clip delivery</span>
+            <span
+              class="feature-tag t"
+              data-fr="Livraison d'extrait"
+              data-en="Clip delivery"
+              >Livraison d'extrait</span
+            >
           </div>
-
           <div class="feature-card reveal reveal-delay-2">
             <div class="feature-num">03</div>
             <div class="feature-icon">📈</div>
-            <h3>Live market data in every answer.</h3>
-            <p>
-              Ask about a BTC setup forming right now. The AI connects current
-              price action to the lesson that covers it. Theory and reality, in
-              one answer.
+            <h3
+              class="t"
+              data-fr="Données de marché en direct dans chaque réponse."
+              data-en="Live market data in every answer."
+            >
+              Données de marché en direct dans chaque réponse.
+            </h3>
+            <p
+              class="t"
+              data-fr="Pose une question sur une configuration BTC qui se forme maintenant. L'IA relie l'action actuelle des prix à la leçon qui la couvre. Théorie et réalité, dans une seule réponse."
+              data-en="Ask about a BTC setup forming right now. The AI connects current price action to the lesson that covers it. Theory and reality, in one answer."
+            >
+              Pose une question sur une configuration BTC qui se forme
+              maintenant. L'IA relie l'action actuelle des prix à la leçon qui
+              la couvre. Théorie et réalité, dans une seule réponse.
             </p>
-            <span class="feature-tag">Real-time data</span>
+            <span
+              class="feature-tag t"
+              data-fr="Données en temps réel"
+              data-en="Real-time data"
+              >Données en temps réel</span
+            >
           </div>
-
           <div class="feature-card reveal">
             <div class="feature-num">04</div>
             <div class="feature-icon">🌍</div>
-            <h3>English & French. No switching.</h3>
-            <p>
-              Ask in English. Ask in French. Switch mid-conversation. The AI
-              follows you perfectly — the same depth, the same accuracy, in both
-              languages.
+            <h3
+              class="t"
+              data-fr="Français &amp; anglais. Sans changer de mode."
+              data-en="English &amp; French. No switching."
+            >
+              Français &amp; anglais. Sans changer de mode.
+            </h3>
+            <p
+              class="t"
+              data-fr="Écris en français. Écris en anglais. Change en pleine conversation. L'IA te suit parfaitement — la même profondeur, la même précision, dans les deux langues."
+              data-en="Ask in English. Ask in French. Switch mid-conversation. The AI follows you perfectly — the same depth, the same accuracy, in both languages."
+            >
+              Écris en français. Écris en anglais. Change en pleine
+              conversation. L'IA te suit parfaitement — la même profondeur, la
+              même précision, dans les deux langues.
             </p>
-            <span class="feature-tag">Bilingual</span>
+            <span class="feature-tag t" data-fr="Bilingue" data-en="Bilingual"
+              >Bilingue</span
+            >
           </div>
-
           <div class="feature-card reveal reveal-delay-1">
             <div class="feature-num">05</div>
             <div class="feature-icon">💬</div>
-            <h3>A real conversation, not a search box.</h3>
-            <p>
-              "Wait, go deeper on the second part." It remembers everything.
-              Push back. Ask follow-ups. Challenge the answer. This is how real
-              learning actually works.
+            <h3
+              class="t"
+              data-fr="Une vraie conversation, pas une barre de recherche."
+              data-en="A real conversation, not a search box."
+            >
+              Une vraie conversation, pas une barre de recherche.
+            </h3>
+            <p
+              class="t"
+              data-fr="«Attends, peux-tu approfondir la deuxième partie?» Elle se souvient de tout. Relance. Questionne. Pousse la réponse plus loin. C'est comme ça qu'on apprend vraiment."
+              data-en='"Wait, go deeper on the second part." It remembers everything. Push back. Ask follow-ups. Challenge the answer. This is how real learning actually works.'
+            >
+              «Attends, peux-tu approfondir la deuxième partie?» Elle se
+              souvient de tout. Relance. Questionne. Pousse la réponse plus
+              loin. C'est comme ça qu'on apprend vraiment.
             </p>
-            <span class="feature-tag">Memory-enabled</span>
+            <span
+              class="feature-tag t"
+              data-fr="Mémoire activée"
+              data-en="Memory-enabled"
+              >Mémoire activée</span
+            >
           </div>
-
           <div class="feature-card reveal reveal-delay-2">
             <div class="feature-num">06</div>
             <div class="feature-icon">🔒</div>
-            <h3>Zero judgment. Zero wait. 24/7.</h3>
-            <p>
-              The question you've been sitting on for two weeks? Ask it. Right
-              now. At midnight. The AI has infinite patience and zero ego. It
-              exists to help you win.
+            <h3
+              class="t"
+              data-fr="Zéro jugement. Zéro attente. 24/7."
+              data-en="Zero judgment. Zero wait. 24/7."
+            >
+              Zéro jugement. Zéro attente. 24/7.
+            </h3>
+            <p
+              class="t"
+              data-fr="Cette question que tu gardes depuis deux semaines? Pose-la. Maintenant. À minuit. L'IA a une patience infinie et zéro ego. Elle existe pour t'aider à gagner."
+              data-en="The question you've been sitting on for two weeks? Ask it. Right now. At midnight. The AI has infinite patience and zero ego. It exists to help you win."
+            >
+              Cette question que tu gardes depuis deux semaines? Pose-la.
+              Maintenant. À minuit. L'IA a une patience infinie et zéro ego.
+              Elle existe pour t'aider à gagner.
             </p>
-            <span class="feature-tag">Always available</span>
+            <span
+              class="feature-tag t"
+              data-fr="Toujours disponible"
+              data-en="Always available"
+              >Toujours disponible</span
+            >
           </div>
         </div>
       </div>
     </section>
 
-    <!-- STATS -->
     <div class="stats-section">
       <div class="stats-grid">
         <div class="stat-item">
-          <div class="stat-number">&lt;15s</div>
-          <div class="stat-label">Response time</div>
+          <div class="stat-number">&lt;5s</div>
+          <div
+            class="stat-label t"
+            data-fr="Temps de réponse"
+            data-en="Response time"
+          >
+            Temps de réponse
+          </div>
         </div>
         <div class="stat-item">
           <div class="stat-number">100%</div>
-          <div class="stat-label">Course-grounded</div>
+          <div
+            class="stat-label t"
+            data-fr="Ancré dans le cours"
+            data-en="Course-grounded"
+          >
+            Ancré dans le cours
+          </div>
         </div>
         <div class="stat-item">
           <div class="stat-number">24/7</div>
-          <div class="stat-label">Always available</div>
+          <div
+            class="stat-label t"
+            data-fr="Toujours disponible"
+            data-en="Always available"
+          >
+            Toujours disponible
+          </div>
         </div>
         <div class="stat-item">
           <div class="stat-number">20+</div>
-          <div class="stat-label">Languages supported</div>
+          <div
+            class="stat-label t"
+            data-fr="Langues supportées"
+            data-en="Languages supported"
+          >
+            Langues supportées
+          </div>
         </div>
       </div>
     </div>
 
-    <!-- COMPARISON -->
     <section class="section comparison-section">
       <div class="section-inner">
-        <div class="section-label">Why This Wins</div>
-        <h2>The old way vs.<br /><em>The TTF AI way.</em></h2>
+        <div
+          class="section-label t"
+          data-fr="Pourquoi Ça Gagne"
+          data-en="Why This Wins"
+        >
+          Pourquoi Ça Gagne
+        </div>
+        <h2>
+          <span
+            class="t"
+            data-fr="L'ancienne façon vs."
+            data-en="The old way vs."
+            >L'ancienne façon vs.</span
+          ><br /><em
+            class="t"
+            data-fr="La façon TTF AI."
+            data-en="The TTF AI way."
+            >La façon TTF AI.</em
+          >
+        </h2>
         <div class="comparison-table reveal">
           <div class="comp-row comp-header">
-            <div class="comp-cell">Scenario</div>
-            <div class="comp-cell center">Without AI</div>
-            <div class="comp-cell center col-ttf">With TTF AI</div>
+            <div class="comp-cell t" data-fr="Scénario" data-en="Scenario">
+              Scénario
+            </div>
+            <div
+              class="comp-cell center t"
+              data-fr="Sans IA"
+              data-en="Without AI"
+            >
+              Sans IA
+            </div>
+            <div
+              class="comp-cell center col-ttf t"
+              data-fr="Avec TTF AI"
+              data-en="With TTF AI"
+            >
+              Avec TTF AI
+            </div>
           </div>
           <div class="comp-row">
-            <div class="comp-cell">
-              Question at midnight before a volatile open
+            <div
+              class="comp-cell t"
+              data-fr="Question à minuit avant une ouverture volatile"
+              data-en="Question at midnight before a volatile open"
+            >
+              Question à minuit avant une ouverture volatile
             </div>
             <div class="comp-cell center"><span class="cross">✕</span></div>
             <div class="comp-cell center col-ttf">
@@ -1951,8 +2259,12 @@
             </div>
           </div>
           <div class="comp-row">
-            <div class="comp-cell">
-              Answers that actually match the TTF framework
+            <div
+              class="comp-cell t"
+              data-fr="Réponses qui correspondent vraiment au cadre TTF"
+              data-en="Answers that actually match the TTF framework"
+            >
+              Réponses qui correspondent vraiment au cadre TTF
             </div>
             <div class="comp-cell center"><span class="cross">✕</span></div>
             <div class="comp-cell center col-ttf">
@@ -1960,8 +2272,12 @@
             </div>
           </div>
           <div class="comp-row">
-            <div class="comp-cell">
-              The exact clip from the exact lesson — instantly
+            <div
+              class="comp-cell t"
+              data-fr="L'extrait exact de la leçon exacte — instantanément"
+              data-en="The exact clip from the exact lesson — instantly"
+            >
+              L'extrait exact de la leçon exacte — instantanément
             </div>
             <div class="comp-cell center"><span class="cross">✕</span></div>
             <div class="comp-cell center col-ttf">
@@ -1969,8 +2285,12 @@
             </div>
           </div>
           <div class="comp-row">
-            <div class="comp-cell">
-              Follow-up questions, push back, go deeper
+            <div
+              class="comp-cell t"
+              data-fr="Questions de suivi, aller plus loin, approfondir"
+              data-en="Follow-up questions, push back, go deeper"
+            >
+              Questions de suivi, aller plus loin, approfondir
             </div>
             <div class="comp-cell center"><span class="cross">✕</span></div>
             <div class="comp-cell center col-ttf">
@@ -1978,8 +2298,12 @@
             </div>
           </div>
           <div class="comp-row">
-            <div class="comp-cell">
-              Live crypto prices woven into the answer
+            <div
+              class="comp-cell t"
+              data-fr="Prix crypto en direct intégrés dans les réponses"
+              data-en="Live crypto prices woven into the answer"
+            >
+              Prix crypto en direct intégrés dans les réponses
             </div>
             <div class="comp-cell center"><span class="cross">✕</span></div>
             <div class="comp-cell center col-ttf">
@@ -1987,8 +2311,12 @@
             </div>
           </div>
           <div class="comp-row">
-            <div class="comp-cell">
-              Ask the "embarrassing" question without fear
+            <div
+              class="comp-cell t"
+              data-fr="Poser la question «embarrassante» sans crainte"
+              data-en='Ask the "embarrassing" question without fear'
+            >
+              Poser la question «embarrassante» sans crainte
             </div>
             <div class="comp-cell center"><span class="cross">✕</span></div>
             <div class="comp-cell center col-ttf">
@@ -1996,8 +2324,12 @@
             </div>
           </div>
           <div class="comp-row">
-            <div class="comp-cell">
-              Bilingual — switch between EN and FR freely
+            <div
+              class="comp-cell t"
+              data-fr="Bilingue — passer librement entre FR et EN"
+              data-en="Bilingual — switch between EN and FR freely"
+            >
+              Bilingue — passer librement entre FR et EN
             </div>
             <div class="comp-cell center"><span class="cross">✕</span></div>
             <div class="comp-cell center col-ttf">
@@ -2008,56 +2340,106 @@
       </div>
     </section>
 
-    <!-- TESTIMONIALS -->
     <section class="section testimonials-section">
       <div class="section-inner">
-        <div class="section-label">Student Results</div>
-        <h2>What students are<br /><em>actually saying.</em></h2>
+        <div
+          class="section-label t"
+          data-fr="Résultats des Étudiants"
+          data-en="Student Results"
+        >
+          Résultats des Étudiants
+        </div>
+        <h2>
+          <span
+            class="t"
+            data-fr="Ce que les étudiants"
+            data-en="What students are"
+            >Ce que les étudiants</span
+          ><br /><em
+            class="t"
+            data-fr="disent vraiment."
+            data-en="actually saying."
+            >disent vraiment.</em
+          >
+        </h2>
         <div class="testi-grid">
           <div class="testi-card reveal">
             <div class="stars">★★★★★</div>
-            <p class="testi-text">
-              "I was stuck on SMC order blocks for two weeks. Literally two
-              weeks of confusion. I asked the AI at 1am, got a clear answer with
-              the exact clip from Module 3, and it finally clicked. I made my
-              first profitable trade three days later."
+            <p
+              class="testi-text t"
+              data-fr="«J'étais bloqué sur les order blocks SMC depuis deux semaines. Littéralement deux semaines de confusion. J'ai posé la question à 1h du matin, j'ai eu une réponse claire avec l'extrait exact du Module 3, et ça a finalement cliqué. J'ai fait mon premier trade rentable trois jours plus tard.»"
+              data-en='"I was stuck on SMC order blocks for two weeks. Literally two weeks of confusion. I asked the AI at 1am, got a clear answer with the exact clip from Module 3, and it finally clicked. I made my first profitable trade three days later."'
+            >
+              «J'étais bloqué sur les order blocks SMC depuis deux semaines.
+              Littéralement deux semaines de confusion. J'ai posé la question à
+              1h du matin, j'ai eu une réponse claire avec l'extrait exact du
+              Module 3, et ça a finalement cliqué. J'ai fait mon premier trade
+              rentable trois jours plus tard.»
             </p>
             <div class="testi-author">
               <div class="author-avatar">MK</div>
               <div>
                 <div class="author-name">Marc K.</div>
-                <div class="author-role">Crypto track · Montreal</div>
+                <div
+                  class="author-role t"
+                  data-fr="Volet crypto · Montréal"
+                  data-en="Crypto track · Montreal"
+                >
+                  Volet crypto · Montréal
+                </div>
               </div>
             </div>
           </div>
           <div class="testi-card reveal reveal-delay-1">
             <div class="stars">★★★★★</div>
-            <p class="testi-text">
-              "I almost quit the course because I felt like I was always behind.
-              With the AI I can ask anything without looking stupid in the
-              group. I've gone through twice as much content in half the time."
+            <p
+              class="testi-text t"
+              data-fr="«J'ai failli abandonner le cours parce que j'avais l'impression d'être toujours en retard. Avec l'IA, je peux poser n'importe quelle question sans avoir l'air stupide dans le groupe. J'ai couvert deux fois plus de contenu en deux fois moins de temps.»"
+              data-en='"I almost quit the course because I felt like I was always behind. With the AI I can ask anything without looking stupid in the group. I&apos;ve gone through twice as much content in half the time."'
+            >
+              «J'ai failli abandonner le cours parce que j'avais l'impression
+              d'être toujours en retard. Avec l'IA, je peux poser n'importe
+              quelle question sans avoir l'air stupide dans le groupe. J'ai
+              couvert deux fois plus de contenu en deux fois moins de temps.»
             </p>
             <div class="testi-author">
               <div class="author-avatar">SR</div>
               <div>
                 <div class="author-name">Sophie R.</div>
-                <div class="author-role">Stocks track · Ottawa</div>
+                <div
+                  class="author-role t"
+                  data-fr="Volet actions · Ottawa"
+                  data-en="Stocks track · Ottawa"
+                >
+                  Volet actions · Ottawa
+                </div>
               </div>
             </div>
           </div>
           <div class="testi-card reveal reveal-delay-2">
             <div class="stars">★★★★★</div>
-            <p class="testi-text">
-              "The live market data thing is insane. I asked about a BTC setup
-              forming right now and the AI connected it to the lesson on
-              liquidity grabs AND showed me current price action. That's not a
-              chatbot. That's an edge."
+            <p
+              class="testi-text t"
+              data-fr="«Le truc avec les données de marché en direct, c'est dingue. J'ai posé une question sur une configuration BTC en train de se former et l'IA l'a reliée à la leçon sur les liquidity grabs ET m'a montré l'action actuelle des prix. C'est pas un chatbot. C'est un avantage.»"
+              data-en="&quot;The live market data thing is insane. I asked about a BTC setup forming right now and the AI connected it to the lesson on liquidity grabs AND showed me current price action. That's not a chatbot. That's an edge.&quot;"
+            >
+              «Le truc avec les données de marché en direct, c'est dingue. J'ai
+              posé une question sur une configuration BTC en train de se former
+              et l'IA l'a reliée à la leçon sur les liquidity grabs ET m'a
+              montré l'action actuelle des prix. C'est pas un chatbot. C'est un
+              avantage.»
             </p>
             <div class="testi-author">
               <div class="author-avatar">DT</div>
               <div>
                 <div class="author-name">Dave T.</div>
-                <div class="author-role">Crypto + Metals · Toronto</div>
+                <div
+                  class="author-role t"
+                  data-fr="Crypto + Métaux · Toronto"
+                  data-en="Crypto + Metals · Toronto"
+                >
+                  Crypto + Métaux · Toronto
+                </div>
               </div>
             </div>
           </div>
@@ -2065,126 +2447,255 @@
       </div>
     </section>
 
-    <!-- FAQ -->
     <section class="section faq-section">
       <div class="section-inner">
-        <div class="section-label">Common Questions</div>
-        <h2>Everything you're<br />wondering about.</h2>
+        <div
+          class="section-label t"
+          data-fr="Questions Fréquentes"
+          data-en="Common Questions"
+        >
+          Questions Fréquentes
+        </div>
+        <h2
+          class="t"
+          data-fr="Tout ce que tu veux savoir."
+          data-en="Everything you're wondering about."
+        >
+          Tout ce que tu veux savoir.
+        </h2>
         <div class="faq-grid" style="margin-top: 56px">
           <div class="faq-item">
             <div class="faq-q">
-              Do I need to do anything to set it up?
-              <span class="arrow">+</span>
+              <span
+                class="t"
+                data-fr="Est-ce que je dois faire quelque chose pour l'installer?"
+                data-en="Do I need to do anything to set it up?"
+                >Est-ce que je dois faire quelque chose pour l'installer?</span
+              ><span class="arrow">+</span>
             </div>
-            <div class="faq-a">
-              Nothing. Once you subscribe, the AI Instructor bot is already in
-              your Discord server. Just go to the #ai-instructor channel and
-              start asking. It's live in under 60 seconds.
-            </div>
-          </div>
-          <div class="faq-item">
-            <div class="faq-q">
-              Will it ever give me advice that contradicts the TTF course?
-              <span class="arrow">+</span>
-            </div>
-            <div class="faq-a">
-              No — this is the core design principle. The AI is trained
-              exclusively on TTF course content and won't pull from generic
-              trading sources. If it can't find the answer in the TTF material,
-              it tells you that too.
+            <div
+              class="faq-a t"
+              data-fr="Rien du tout. Dès que tu t'abonnes, le bot TTF AI est déjà dans ton serveur Discord. Va simplement dans le canal #ai-instructor et commence à poser tes questions. Il est actif en moins de 60 secondes."
+              data-en="Nothing. Once you subscribe, the AI Instructor bot is already in your Discord server. Just go to the #ai-instructor channel and start asking. It's live in under 60 seconds."
+            >
+              Rien du tout. Dès que tu t'abonnes, le bot TTF AI est déjà dans
+              ton serveur Discord. Va simplement dans le canal #ai-instructor et
+              commence à poser tes questions. Il est actif en moins de 60
+              secondes.
             </div>
           </div>
           <div class="faq-item">
             <div class="faq-q">
-              Is there a question limit? <span class="arrow">+</span>
+              <span
+                class="t"
+                data-fr="Est-ce qu'il pourrait me donner des conseils qui contredisent le cours TTF?"
+                data-en="Will it ever give me advice that contradicts the TTF course?"
+                >Est-ce qu'il pourrait me donner des conseils qui contredisent
+                le cours TTF?</span
+              ><span class="arrow">+</span>
             </div>
-            <div class="faq-a">
-              Zero. No caps, no daily limits, no cooldowns. Ask one question or
-              ask a hundred. The AI is available 24/7 with full access at all
-              times.
+            <div
+              class="faq-a t"
+              data-fr="Non — c'est le principe de conception fondamental. L'IA est entraînée exclusivement sur le contenu du cours TTF et ne piochera pas dans des sources de trading génériques. Si elle ne trouve pas la réponse dans le matériel TTF, elle te le dit aussi."
+              data-en="No — this is the core design principle. The AI is trained exclusively on TTF course content and won't pull from generic trading sources. If it can't find the answer in the TTF material, it tells you that too."
+            >
+              Non — c'est le principe de conception fondamental. L'IA est
+              entraînée exclusivement sur le contenu du cours TTF et ne piochera
+              pas dans des sources de trading génériques. Si elle ne trouve pas
+              la réponse dans le matériel TTF, elle te le dit aussi.
             </div>
           </div>
           <div class="faq-item">
             <div class="faq-q">
-              I'm on the French track — will this work for me?
-              <span class="arrow">+</span>
+              <span
+                class="t"
+                data-fr="Y a-t-il une limite au nombre de questions?"
+                data-en="Is there a question limit?"
+                >Y a-t-il une limite au nombre de questions?</span
+              ><span class="arrow">+</span>
             </div>
-            <div class="faq-a">
-              Completely. Ask in French, get answers in French, switch to
-              English mid-conversation — the AI matches your language with the
-              same depth and accuracy in both.
+            <div
+              class="faq-a t"
+              data-fr="Zéro. Aucune limite, aucun quota quotidien, aucun délai d'attente. Pose une question ou pose-en cent. L'IA est disponible 24/7 avec un accès complet en tout temps."
+              data-en="Zero. No caps, no daily limits, no cooldowns. Ask one question or ask a hundred. The AI is available 24/7 with full access at all times."
+            >
+              Zéro. Aucune limite, aucun quota quotidien, aucun délai d'attente.
+              Pose une question ou pose-en cent. L'IA est disponible 24/7 avec
+              un accès complet en tout temps.
             </div>
           </div>
           <div class="faq-item">
             <div class="faq-q">
-              What if it's not for me? <span class="arrow">+</span>
+              <span
+                class="t"
+                data-fr="Je suis sur le volet francophone — est-ce que ça va fonctionner pour moi?"
+                data-en="I'm on the French track — will this work for me?"
+                >Je suis sur le volet francophone — est-ce que ça va fonctionner
+                pour moi?</span
+              ><span class="arrow">+</span>
             </div>
-            <div class="faq-a">
-              Simple. You can cancel anytime from your account page in under 30
-              seconds — no questions asked, no explanation needed, no runaround.
+            <div
+              class="faq-a t"
+              data-fr="Absolument. Écris en français, reçois des réponses en français, passe à l'anglais en pleine conversation — l'IA s'adapte à ta langue avec la même profondeur et la même précision dans les deux."
+              data-en="Completely. Ask in French, get answers in French, switch to English mid-conversation — the AI matches your language with the same depth and accuracy in both."
+            >
+              Absolument. Écris en français, reçois des réponses en français,
+              passe à l'anglais en pleine conversation — l'IA s'adapte à ta
+              langue avec la même profondeur et la même précision dans les deux.
+            </div>
+          </div>
+          <div class="faq-item">
+            <div class="faq-q">
+              <span
+                class="t"
+                data-fr="Et si ce n'est pas fait pour moi?"
+                data-en="What if it's not for me?"
+                >Et si ce n'est pas fait pour moi?</span
+              ><span class="arrow">+</span>
+            </div>
+            <div
+              class="faq-a t"
+              data-fr="Simple. Tu peux annuler en tout temps depuis ta page de compte en moins de 30 secondes — sans questions, sans explications, sans complications."
+              data-en="Simple. You can cancel anytime from your account page in under 30 seconds — no questions asked, no explanation needed, no runaround."
+            >
+              Simple. Tu peux annuler en tout temps depuis ta page de compte en
+              moins de 30 secondes — sans questions, sans explications, sans
+              complications.
             </div>
           </div>
         </div>
       </div>
     </section>
 
-    <!-- PRICING -->
     <section class="section pricing-section" id="pricing">
       <div class="section-inner">
-        <div class="section-label">Get Access</div>
-        <h2>Stop leaving your<br /><em>course on the table.</em></h2>
-        <p class="pricing-sub">
-          You paid for the knowledge. The AI makes sure you actually use it —
-          every question answered, every concept locked in, every edge
-          maximized.
+        <div
+          class="section-label t"
+          data-fr="Obtenir l'Accès"
+          data-en="Get Access"
+        >
+          Obtenir l'Accès
+        </div>
+        <h2>
+          <span
+            class="t"
+            data-fr="Arrête de laisser ton cours"
+            data-en="Stop leaving your"
+            >Arrête de laisser ton cours</span
+          ><br /><em
+            class="t"
+            data-fr="sur la table."
+            data-en="course on the table."
+            >sur la table.</em
+          >
+        </h2>
+        <p
+          class="pricing-sub t"
+          data-fr="Tu as payé pour le savoir. L'IA s'assure que tu l'utilises vraiment — chaque question répondue, chaque concept ancré, chaque avantage maximisé."
+          data-en="You paid for the knowledge. The AI makes sure you actually use it — every question answered, every concept locked in, every edge maximized."
+        >
+          Tu as payé pour le savoir. L'IA s'assure que tu l'utilises vraiment —
+          chaque question répondue, chaque concept ancré, chaque avantage
+          maximisé.
         </p>
-
         <div class="pricing-layout">
           <div class="pricing-card reveal">
-            <div class="pricing-badge">Most Popular</div>
-            <div class="plan-type">TTF AI Instructor — Full Access</div>
-            <div class="price">
-              <sup>$</sup><span class="amount">47</span><sub>/mo</sub>
+            <div
+              class="pricing-badge t"
+              data-fr="Le Plus Populaire"
+              data-en="Most Popular"
+            >
+              Le Plus Populaire
             </div>
-            <div class="price-yearly">
-              or $397/year — <strong>save $167</strong>
+            <div class="plan-type" id="plan-type">
+              TTF AI Instructor — Accès Complet
+            </div>
+            <div class="price">
+              <sup>$</sup><span class="amount">47</span
+              ><sub class="t" data-fr="/mois" data-en="/mo">/mois</sub>
+            </div>
+            <div class="price-yearly" id="price-yearly">
+              ou 397$/an — <strong>économise 167$</strong>
             </div>
             <ul class="price-features">
               <li>
-                <span class="check">✓</span> Unlimited questions — 24/7, no
-                caps, no cooldowns
+                <span class="check">✓</span>
+                <span
+                  class="t"
+                  data-fr="Questions illimitées — 24/7, sans limite ni délai"
+                  data-en="Unlimited questions — 24/7, no caps, no cooldowns"
+                  >Questions illimitées — 24/7, sans limite ni délai</span
+                >
               </li>
               <li>
-                <span class="check">✓</span> Instant video clip delivery with
-                every answer
+                <span class="check">✓</span>
+                <span
+                  class="t"
+                  data-fr="Livraison instantanée d'extrait vidéo avec chaque réponse"
+                  data-en="Instant video clip delivery with every answer"
+                  >Livraison instantanée d'extrait vidéo avec chaque
+                  réponse</span
+                >
               </li>
               <li>
-                <span class="check">✓</span> Direct lesson links to your Skool
-                course page
+                <span class="check">✓</span>
+                <span
+                  class="t"
+                  data-fr="Liens directs vers ta page de cours Skool"
+                  data-en="Direct lesson links to your Skool course page"
+                  >Liens directs vers ta page de cours Skool</span
+                >
               </li>
               <li>
-                <span class="check">✓</span> Live crypto market data integrated
-                into answers
+                <span class="check">✓</span>
+                <span
+                  class="t"
+                  data-fr="Données de marché crypto en direct intégrées"
+                  data-en="Live crypto market data integrated into answers"
+                  >Données de marché crypto en direct intégrées</span
+                >
               </li>
               <li>
-                <span class="check">✓</span> English & French fully supported
+                <span class="check">✓</span>
+                <span
+                  class="t"
+                  data-fr="Français &amp; anglais entièrement supportés"
+                  data-en="English &amp; French fully supported"
+                  >Français &amp; anglais entièrement supportés</span
+                >
               </li>
               <li>
-                <span class="check">✓</span> Conversation memory — natural
-                follow-up questions
+                <span class="check">✓</span>
+                <span
+                  class="t"
+                  data-fr="Mémoire de conversation — questions de suivi naturelles"
+                  data-en="Conversation memory — natural follow-up questions"
+                  >Mémoire de conversation — questions de suivi naturelles</span
+                >
               </li>
               <li>
-                <span class="check">✓</span> Personal learning profile built
-                over time
+                <span class="check">✓</span>
+                <span
+                  class="t"
+                  data-fr="Profil d'apprentissage personnalisé construit au fil du temps"
+                  data-en="Personal learning profile built over time"
+                  >Profil d'apprentissage personnalisé construit au fil du
+                  temps</span
+                >
               </li>
               <li>
-                <span class="check">✓</span> Lives inside Discord — zero new
-                apps or logins
+                <span class="check">✓</span>
+                <span
+                  class="t"
+                  data-fr="Intégré à Discord — aucune nouvelle appli ni connexion"
+                  data-en="Lives inside Discord — zero new apps or logins"
+                  >Intégré à Discord — aucune nouvelle appli ni connexion</span
+                >
               </li>
             </ul>
             <a
               href="#"
-              class="btn-primary"
+              class="btn-primary t"
               style="
                 width: 100%;
                 text-align: center;
@@ -2192,58 +2703,102 @@
                 padding: 20px;
                 font-size: 0.9rem;
               "
+              data-fr="Déverrouiller l'Instructeur IA — 47$/mois →"
+              data-en="Unlock AI Instructor Now — $47/mo →"
+              >Déverrouiller l'Instructeur IA — 47$/mois →</a
             >
-              Unlock AI Instructor Now — $47/mo →
-            </a>
-            <div class="guarantee">
-              🔒 &nbsp;Cancel anytime. No questions asked. No hassle.
+            <div
+              class="guarantee t"
+              data-fr="🔒 &nbsp;Annulation à tout moment. Sans questions. Sans tracas."
+              data-en="🔒 &nbsp;Cancel anytime. No questions asked. No hassle."
+            >
+              🔒 &nbsp;Annulation à tout moment. Sans questions. Sans tracas.
             </div>
           </div>
-
           <div class="pricing-value-list reveal reveal-delay-1">
             <div class="value-item">
               <div class="value-icon">⚡</div>
               <div class="value-text">
-                <h4>You're already paying for the knowledge.</h4>
-                <p>
-                  The AI doesn't add to your workload. It makes the course you
-                  already own 10x more useful — by making sure you can access
-                  any part of it, any time, in any language.
+                <h4
+                  class="t"
+                  data-fr="Tu paies déjà pour le savoir."
+                  data-en="You're already paying for the knowledge."
+                >
+                  Tu paies déjà pour le savoir.
+                </h4>
+                <p
+                  class="t"
+                  data-fr="L'IA n'alourdit pas ta charge de travail. Elle rend le cours que tu possèdes déjà 10 fois plus utile — en s'assurant que tu peux accéder à n'importe quelle partie, n'importe quand, dans n'importe quelle langue."
+                  data-en="The AI doesn't add to your workload. It makes the course you already own 10x more useful — by making sure you can access any part of it, any time, in any language."
+                >
+                  L'IA n'alourdit pas ta charge de travail. Elle rend le cours
+                  que tu possèdes déjà 10 fois plus utile — en s'assurant que tu
+                  peux accéder à n'importe quelle partie, n'importe quand, dans
+                  n'importe quelle langue.
                 </p>
               </div>
             </div>
             <div class="value-item">
               <div class="value-icon">📉</div>
               <div class="value-text">
-                <h4>What does one bad trade cost you?</h4>
-                <p>
-                  If a single confused decision costs you more than $47 — and it
-                  will — the AI has already paid for itself. Once. In month one.
+                <h4
+                  class="t"
+                  data-fr="Combien te coûte un mauvais trade?"
+                  data-en="What does one bad trade cost you?"
+                >
+                  Combien te coûte un mauvais trade?
+                </h4>
+                <p
+                  class="t"
+                  data-fr="Si une seule décision confuse te coûte plus de 47$ — et ça arrivera — l'IA s'est déjà rentabilisée. Une fois. Dès le premier mois."
+                  data-en="If a single confused decision costs you more than $47 — and it will — the AI has already paid for itself. Once. In month one."
+                >
+                  Si une seule décision confuse te coûte plus de 47$ — et ça
+                  arrivera — l'IA s'est déjà rentabilisée. Une fois. Dès le
+                  premier mois.
                 </p>
               </div>
             </div>
             <div class="value-item">
               <div class="value-icon">🏆</div>
               <div class="value-text">
-                <h4>
-                  This is the gap between students who stick and students who
-                  quit.
+                <h4
+                  class="t"
+                  data-fr="C'est ce qui distingue les étudiants qui restent de ceux qui abandonnent."
+                  data-en="This is the gap between students who stick and students who quit."
+                >
+                  C'est ce qui distingue les étudiants qui restent de ceux qui
+                  abandonnent.
                 </h4>
-                <p>
-                  The ones who quit were never missing intelligence. They were
-                  missing a place to ask questions without judgment. This is
-                  that place.
+                <p
+                  class="t"
+                  data-fr="Ceux qui ont abandonné ne manquaient pas d'intelligence. Ils manquaient d'un endroit pour poser des questions sans jugement. C'est cet endroit."
+                  data-en="The ones who quit were never missing intelligence. They were missing a place to ask questions without judgment. This is that place."
+                >
+                  Ceux qui ont abandonné ne manquaient pas d'intelligence. Ils
+                  manquaient d'un endroit pour poser des questions sans
+                  jugement. C'est cet endroit.
                 </p>
               </div>
             </div>
             <div class="value-item">
               <div class="value-icon">🎯</div>
               <div class="value-text">
-                <h4>Zero friction. Zero setup.</h4>
-                <p>
-                  You're already in the Discord. The AI is already there.
-                  Subscribe and it's live in 60 seconds — no new apps, no new
-                  logins, nothing to install.
+                <h4
+                  class="t"
+                  data-fr="Zéro friction. Zéro configuration."
+                  data-en="Zero friction. Zero setup."
+                >
+                  Zéro friction. Zéro configuration.
+                </h4>
+                <p
+                  class="t"
+                  data-fr="Tu es déjà sur Discord. L'IA est déjà là. Abonne-toi et c'est actif en 60 secondes — aucune nouvelle appli, aucune nouvelle connexion, rien à installer."
+                  data-en="You're already in the Discord. The AI is already there. Subscribe and it's live in 60 seconds — no new apps, no new logins, nothing to install."
+                >
+                  Tu es déjà sur Discord. L'IA est déjà là. Abonne-toi et c'est
+                  actif en 60 secondes — aucune nouvelle appli, aucune nouvelle
+                  connexion, rien à installer.
                 </p>
               </div>
             </div>
@@ -2252,52 +2807,156 @@
       </div>
     </section>
 
-    <!-- FINAL CTA -->
     <section class="final-cta">
-      <h2>
-        THE MARKET<br /><em>DOESN'T WAIT.</em><br /><span class="outline"
-          >NEITHER SHOULD YOU.</span
+      <h2 id="cta-h2">
+        LE MARCHÉ<br /><em>N'ATTEND PAS.</em><br /><span class="outline"
+          >TOI NON PLUS.</span
         >
       </h2>
-      <p>
-        Every day without the AI is another day rewatching modules, waiting for
-        answers, and leaving gaps in your edge that the market will eventually
-        find.
+      <p
+        class="t"
+        data-fr="Chaque jour sans l'IA, c'est un autre jour à réécouter des modules, attendre des réponses, et laisser des lacunes dans ton edge que le marché finira par trouver."
+        data-en="Every day without the AI is another day rewatching modules, waiting for answers, and leaving gaps in your edge that the market will eventually find."
+      >
+        Chaque jour sans l'IA, c'est un autre jour à réécouter des modules,
+        attendre des réponses, et laisser des lacunes dans ton edge que le
+        marché finira par trouver.
       </p>
-      <a href="#pricing" class="btn-primary">Get Instant Access →</a>
+      <a
+        href="#pricing"
+        class="btn-primary t"
+        data-fr="Obtenir l'Accès Instantané →"
+        data-en="Get Instant Access →"
+        >Obtenir l'Accès Instantané →</a
+      >
     </section>
 
-    <!-- FOOTER -->
     <footer>
       <div class="logo">TTF <span>AI</span></div>
-      <p>
-        © 2025 The Trading Floor. All rights reserved. For TTF course students
-        only.
+      <p
+        class="t"
+        data-fr="© 2025 The Trading Floor. Tous droits réservés. Pour les étudiants du cours TTF seulement."
+        data-en="© 2025 The Trading Floor. All rights reserved. For TTF course students only."
+      >
+        © 2025 The Trading Floor. Tous droits réservés. Pour les étudiants du
+        cours TTF seulement.
       </p>
     </footer>
 
     <script>
+      let lang = "fr";
+
+      const heroH1 = {
+        fr: "TON COURS A UNE<br>ARME <em>SECRÈTE.</em>",
+        en: "YOUR COURSE<br>HAS A SECRET<br><em>WEAPON.</em>",
+      };
+      const heroSub = {
+        fr: "Un <strong>instructeur IA 24/7</strong> entraîné sur chaque leçon TTF, chaque module, chaque concept — qui vit dans ton Discord et répond à tes questions <strong>avant l'ouverture des marchés.</strong>",
+        en: "A <strong>24/7 AI instructor</strong> trained on every TTF lesson, every module, every concept — that lives inside your Discord and answers your questions <strong>before the market opens.</strong>",
+      };
+      const demoH2 = {
+        fr: "Pose n'importe quelle question.<br>Reçois la <em>leçon exacte</em><br>qui la couvre.",
+        en: "Ask anything.<br>Get the <em>exact lesson</em><br>that covers it.",
+      };
+      const demoHighlight = {
+        fr: "💬 \"J'étais bloqué sur les order blocks SMC depuis deux semaines. J'ai posé la question à 1h du matin, j'ai eu l'extrait du Module 3, et tout a cliqué. J'ai fait mon premier trade rentable trois jours plus tard.\" — Marc K., Montréal",
+        en: '💬 "I was stuck on SMC order blocks for two weeks. Asked at 1am, got the clip from Module 3, it clicked. Made my first profitable trade three days later." — Marc K., Montreal',
+      };
+      const aiReply = {
+        fr: "Le cours fait une distinction précise ici. Un <strong style=\"color:var(--gold)\">liquidity grab</strong> désigne le prix qui balaie un niveau clé où des ordres sont regroupés (au-dessus des swing highs ou en dessous des swing lows) avant de s'inverser. Un stop hunt en est un sous-ensemble — il cible spécifiquement les clusters de stop-loss des traders retail.<br><br>Le cadre TTF les traite comme liés mais pas identiques. Jay couvre les critères exacts dans le Module 4 — voici l'extrait :",
+        en: 'The course draws a specific distinction here. A <strong style="color:var(--gold)">liquidity grab</strong> refers to price sweeping a key level where orders are clustered (above swing highs or below swing lows) before reversing. A stop hunt is a subset of this — it specifically targets retail stop-loss clusters.<br><br>The TTF framework treats them as related but not identical. Jay covers the exact criteria in Module 4 — here\'s the clip:',
+      };
+      const statementH2 = {
+        fr: 'ET SI TON COURS<br>POUVAIT TE RÉPONDRE.<br><em>INSTANTANÉMENT.</em><br><span class="outline">PARFAITEMENT.</span>',
+        en: 'WHAT IF YOUR COURSE<br>COULD ANSWER BACK.<br><em>INSTANTLY.</em><br><span class="outline">PERFECTLY.</span>',
+      };
+      const ctaH2 = {
+        fr: 'LE MARCHÉ<br><em>N\'ATTEND PAS.</em><br><span class="outline">TOI NON PLUS.</span>',
+        en: 'THE MARKET<br><em>DOESN\'T WAIT.</em><br><span class="outline">NEITHER SHOULD YOU.</span>',
+      };
+      const featuresH2 = {
+        fr: "Six raisons pour lesquelles ça change tout.",
+        en: "Six reasons this changes everything.",
+      };
+      const priceYearly = {
+        fr: "ou 397$/an — <strong>économise 167$</strong>",
+        en: "or $397/year — <strong>save $167</strong>",
+      };
+      const planType = {
+        fr: "TTF AI Instructor — Accès Complet",
+        en: "TTF AI Instructor — Full Access",
+      };
+      const titleText = {
+        fr: "TTF AI Instructor — L'Avantage Caché dans Ton Discord",
+        en: "TTF AI Instructor — The Unfair Advantage Hidden in Your Discord",
+      };
+
+      function setLang(l) {
+        lang = l;
+        document.documentElement.lang = l;
+        document.title = titleText[l];
+
+        document
+          .getElementById("btn-fr")
+          .classList.toggle("active", l === "fr");
+        document
+          .getElementById("btn-en")
+          .classList.toggle("active", l === "en");
+
+        // Simple text/innerHTML swap on .t elements
+        document.querySelectorAll(".t[data-fr][data-en]").forEach((el) => {
+          const val = el.dataset[l];
+          if (val === undefined) return;
+          if (val.includes("<") || val.includes("&amp;") || val.includes("&")) {
+            el.innerHTML = val;
+          } else {
+            el.textContent = val;
+          }
+        });
+
+        // Special innerHTML blocks
+        document.getElementById("hero-h1").innerHTML = heroH1[l];
+        document.getElementById("hero-sub").innerHTML = heroSub[l];
+        document.getElementById("demo-h2").innerHTML = demoH2[l];
+        document.getElementById("demo-highlight").textContent =
+          demoHighlight[l];
+        document.getElementById("ai-reply").innerHTML = aiReply[l];
+        document.getElementById("statement-h2").innerHTML = statementH2[l];
+        document.getElementById("cta-h2").innerHTML = ctaH2[l];
+        document.getElementById("features-h2").textContent = featuresH2[l];
+        document.getElementById("price-yearly").innerHTML = priceYearly[l];
+        document.getElementById("plan-type").textContent = planType[l];
+
+        // Live counter label
+        const sc = document.getElementById("student-count");
+        if (sc)
+          sc.textContent = count + (l === "fr" ? " étudiants" : " students");
+      }
+
       // Scroll reveal
       const observer = new IntersectionObserver(
-        (entries) => {
-          entries.forEach((entry) => {
-            if (entry.isIntersecting) entry.target.classList.add("visible");
-          });
-        },
+        (entries) =>
+          entries.forEach((e) => {
+            if (e.isIntersecting) e.target.classList.add("visible");
+          }),
         { threshold: 0.08, rootMargin: "0px 0px -30px 0px" },
       );
       document
         .querySelectorAll(".reveal")
         .forEach((el) => observer.observe(el));
 
-      // Feature card mouse tracking glow
+      // Feature card glow
       document.querySelectorAll(".feature-card").forEach((card) => {
         card.addEventListener("mousemove", (e) => {
-          const rect = card.getBoundingClientRect();
-          const x = ((e.clientX - rect.left) / rect.width) * 100;
-          const y = ((e.clientY - rect.top) / rect.height) * 100;
-          card.style.setProperty("--mx", x + "%");
-          card.style.setProperty("--my", y + "%");
+          const r = card.getBoundingClientRect();
+          card.style.setProperty(
+            "--mx",
+            ((e.clientX - r.left) / r.width) * 100 + "%",
+          );
+          card.style.setProperty(
+            "--my",
+            ((e.clientY - r.top) / r.height) * 100 + "%",
+          );
         });
       });
 
@@ -2313,15 +2972,16 @@
         });
       });
 
-      // Animate live user count
-      const bannerText = document.querySelector(".urgent-banner");
+      // Live counter
       let count = 247;
       setInterval(() => {
         if (Math.random() > 0.5) {
           count += Math.random() > 0.6 ? 1 : -1;
           count = Math.max(240, Math.min(260, count));
-          const strong = bannerText.querySelector("strong");
-          if (strong) strong.textContent = count + " students";
+          const sc = document.getElementById("student-count");
+          if (sc)
+            sc.textContent =
+              count + (lang === "fr" ? " étudiants" : " students");
         }
       }, 6000);
     </script>
